@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "567091503490",
+    "project_id": "aitrakt",
+    "storage_bucket": "aitrakt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567091503490:android:f5a5687e2f2959f17b2f9b",
+        "android_client_info": {
+          "package_name": "com.ribell.aitrakt"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "567091503490-ja2mv0pd9mgomargnj3hccv9airr94gl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYTEL1WFnBULeu5yMqEwWeAmwu0AI5RW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "567091503490-ja2mv0pd9mgomargnj3hccv9airr94gl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

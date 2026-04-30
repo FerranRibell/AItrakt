@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Theme.AiTrakt" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+
+    <style name="Theme.AiTrakt.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenAnimatedIcon">@drawable/app_logo</item>
+        <item name="windowSplashScreenBackground">@color/black</item>
+        <item name="postSplashScreenTheme">@style/Theme.AiTrakt</item>
+    </style>
+</resources>
